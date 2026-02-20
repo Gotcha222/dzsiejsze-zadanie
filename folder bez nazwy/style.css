@@ -1,0 +1,66 @@
+.navbar{
+    margin: 20px;
+}
+.nav-container{
+    display: line;
+    max-width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+#logo img{
+    width: 30px;
+    height: auto;
+
+}
+ul,li{
+    display: inline-block;
+    float: right;
+    margin-right: 50px;
+    margin: 20px;
+    text-decoration: none;
+}
+#logo img{
+    width: 40px;
+}
+section{
+    padding-left: 55%;
+    margin-top: -30%;
+    font-size: x-large;
+}
+.mapa{
+    width: 1000px;
+    height: 600px;
+}
+.kontakt {
+    width: 70px;
+    height: 70px;
+}
+.zdj{
+    width: 250px;
+    height: 250px;
+    transition: 0.3;
+    
+}
+
+img:hover{
+    transform: scale(1.2);
+}
+aside{
+}
+.stronagluwna{
+    width: 600px;
+    height: 100px;
+} 
+.zdjecieglowne{
+    width: 600px;
+
+    height: 50px;
+}
+body{
+    background-image: url(pngtree-vivid-abstract-texture-a-burst-of-colorful-background-image_13892083.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
